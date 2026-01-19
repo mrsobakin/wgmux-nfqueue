@@ -1,0 +1,6 @@
+device = "wg0"
+master_port = 10000
+
+peers = {
+    "10001" = "PCJLgaPr5LCxeQ2OQ/mieD0rMQ/Hl/vFj3Ima6hUmms="
+}
